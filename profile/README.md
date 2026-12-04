@@ -2,33 +2,33 @@
   <img src="https://raw.githubusercontent.com/Veciscend/.github/main/profile/org-icon.png" alt="Veciscend" width="200">
 </p>
 
-Veciscend（矢量上行）是嵌入式语音产品的工具链与云服务集合，覆盖固件引擎、桌面编辑器、资产分发、云边端语音服务与唤醒词训练平台。
+本仓库为 Veciscend（矢量上行）在 GitHub 上的官方组织主页，汇总公司维护的开发工具、技术组件与开源项目。
 
-本组织下的仓库分为两类：
+组织下的仓库分为两类：
 
-- **引擎与授权源码仓库**，源码完整可见，使用前需接受对应的 Veciscend 商业授权协议。
+- **源码可见的授权仓库**，源码完整公开，使用前需接受对应的 Veciscend 授权协议。
 - **开源仓库**，公开可访问，按各自的开源许可证发布。
 
 若某个仓库的授权状态不明确，请按授权受限处理，并在使用前联系我们。
 
 ---
 
-# Veciscend EDK 与授权源码仓库
+# 授权源码仓库
 
-[Veciscend EDK](https://github.com/Veciscend/VeciscendEDK) 是面向嵌入式产品开发的 C++ 工具包，覆盖框架、平台适配、配置体系、构建期代码生成与 CLI 工具链，当前以 ESP32-S3 为主要目标平台。
+Veciscend 的授权仓库覆盖从固件开发到云端服务的完整工程链路，包含嵌入式开发工具包、桌面工程环境、模型训练平台与云边端服务。
 
 获取授权仓库访问权限需先联系我们签订授权协议。完成后可在以下位置找到对应仓库：
 
-- [VeciscendEDK](https://github.com/Veciscend/VeciscendEDK) — 嵌入式开发工具包，C++ 框架 / ESP32-S3 平台适配 / Rust CLI / Go 与 Python 构建期工具
-- [VeciscendEDKStudio](https://github.com/Veciscend/VeciscendEDKStudio) — 桌面编辑器，Tauri + TypeScript + Rust，Windows 工程视图与 Monaco 编辑器适配
-- [VeciscendWakeNetTrainer](https://github.com/Veciscend/VeciscendWakeNetTrainer) — 唤醒词与命令词训练平台，WinUI 3 桌面客户端 + Rust / Python 训练流水线
-- [VeyServer](https://github.com/Veciscend/VeyServer) — 云边端语音链路服务，VeyConsole / VeyCloud / VeyEdge / VeyProto
+- [VeciscendEDK](https://github.com/Veciscend/VeciscendEDK) — 开发工具包，C++ 框架 / 平台适配 / Rust CLI / Go 与 Python 构建期工具
+- [VeciscendEDKStudio](https://github.com/Veciscend/VeciscendEDKStudio) — 桌面工程环境，Tauri + TypeScript + Rust，工程视图与编辑器适配
+- [VeciscendWakeNetTrainer](https://github.com/Veciscend/VeciscendWakeNetTrainer) — 模型训练平台，WinUI 3 桌面客户端 + Rust / Python 训练流水线
+- [VeyServer](https://github.com/Veciscend/VeyServer) — 云边端服务，VeyConsole / VeyCloud / VeyEdge / VeyProto
 
 请注意：
 
 - 授权仓库在 GitHub 上以 `veciscend-license` 主题标注，仓库内含 `LICENSE` 文件。
 - 对授权仓库的贡献同样受对应的 Veciscend 授权协议约束。
-- ESP-IDF、LVGL、ESP-ADF 等第三方组件继续适用其原始许可证，第三方目录下的 `LICENSE` 优先。
+- 第三方组件继续适用其原始许可证，第三方目录下的 `LICENSE` 优先。
 
 ### 授权类型
 
@@ -58,9 +58,24 @@ Veciscend（矢量上行）是嵌入式语音产品的工具链与云服务集�
 
 ---
 
+# 业务方向
+
+Veciscend 的产品与技术服务面向智能终端设备的技术栈，当前展开的业务方向包括：
+
+| 方向 | 对应仓库 |
+| --- | --- |
+| 终端固件与设备开发工具链 | `VeciscendEDK`、`VeciscendEDKStudio` |
+| 语音与音频模型的训练与部署 | `VeciscendWakeNetTrainer` |
+| 云边端协同的语音链路服务 | `VeyServer` |
+| 工程资产分发与开发者工具 | `VeciscendCenterRepository`、`vscode-veciscend-language-support` |
+
+业务方向随产品规划持续调整，以各仓库自身文档为准。
+
+---
+
 # 支持开源
 
-除维护上述仓库外，Veciscend 也参与更广泛的开源生态。引擎内置 ESP-IDF、LVGL、ESP-ADF 与 ESP-SR 组件，这些组件保留原始许可证，并由[中心仓库](https://github.com/Veciscend/VeciscendCenterRepository)同步分发。
+除维护上述仓库外，Veciscend 也参与更广泛的开源生态。引擎内置的 ESP-IDF、LVGL、ESP-ADF 与 ESP-SR 组件保留原始许可证，并由[中心仓库](https://github.com/Veciscend/VeciscendCenterRepository)同步分发。
 
 ---
 
