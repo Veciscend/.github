@@ -19,7 +19,7 @@ Veciscend 的授权仓库覆盖从固件开发到云端服务的完整工程链�
 
 获取授权仓库访问权限需先联系我们签订授权协议。完成后可在以下位置找到对应仓库：
 
-- [VeciscendEDK](https://github.com/Veciscend/VeciscendEDK) — 开发工具包，C++ 框架 / 平台适配 / Rust CLI / Go 与 Python 构建期工具
+- [VeciscendEDK](https://github.com/Veciscend/VeciscendEDK) — 开发工具包，C++ 框架 / 平台适配 / 专用构建期工具
 - [VeciscendEDKStudio](https://github.com/Veciscend/VeciscendEDKStudio) — 桌面工程环境，Tauri + TypeScript + Rust，工程视图与编辑器适配
 - [VeciscendWakeNetTrainer](https://github.com/Veciscend/VeciscendWakeNetTrainer) — 模型训练平台，WinUI 3 桌面客户端 + Rust / Python 训练流水线
 - [VeyServer](https://github.com/Veciscend/VeyServer) — 云边端服务，VeyConsole / VeyCloud / VeyEdge / VeyProto
